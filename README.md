@@ -37,8 +37,8 @@ Git, GitHub, Docker, VS Code, Postman
 
 ### Connect With Me
 
-- LinkedIn: [Your LinkedIn URL]
-- Email: [Your Professional Email]
+- LinkedIn: [https://www.linkedin.com/in/aarav-goel-83032335b/]
+- Email: [aaravgoel76@gmail.com]
 
 ---
 
